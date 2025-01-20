@@ -1,1 +1,0 @@
-[PERF0001](https://github.com/jassouline/jasapp/wiki/PERF0001)
